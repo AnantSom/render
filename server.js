@@ -16,7 +16,7 @@ app.get('/youtube-ai-quizzer', (req, res) => {
 });
 
 app.get('/bookmark-manager', (req, res) => {
-    res.redirect('http://34.56.5.144:5003');
+    res.redirect('http://8.229.27.137:10000/');
 });
 
 app.get('/movie-hub', (req, res) => {
