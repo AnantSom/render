@@ -20,7 +20,7 @@ app.get('/bookmark-manager', (req, res) => {
 });
 
 app.get('/movie-hub', (req, res) => {
-    res.redirect('http://34.56.5.144:4002');
+    res.redirect('http://8.229.27.137:4002/');
 });
 
 app.get('/todo-list', (req, res) => {
