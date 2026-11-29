@@ -8,11 +8,11 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 // --- Project Redirects ---
 app.get('/ai-mcq-generator', (req, res) => {
-    res.redirect('http://34.56.5.144:5002');
+    res.redirect('http://8.229.27.137:5002/');
 });
 
 app.get('/youtube-ai-quizzer', (req, res) => {
-    res.redirect('http://34.56.5.144:5001');
+    res.redirect('http://8.229.27.137:5001/');
 });
 
 app.get('/bookmark-manager', (req, res) => {
