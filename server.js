@@ -24,7 +24,7 @@ app.get('/movie-hub', (req, res) => {
 });
 
 app.get('/todo-list', (req, res) => {
-    res.redirect('http://34.56.5.144:3001');
+    res.redirect('http://8.229.27.137:3001/');
 });
 
 // Fallback: Serve index.html for any unknown route
